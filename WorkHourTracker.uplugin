@@ -1,0 +1,10 @@
+{
+  "FileVersion": 3,
+  "Version": 1,
+  "VersionName": "1.0",
+  "FriendlyName": "Work Hour Tracker",
+  "Description": "Counts your active hours on a project, per user, and shows them in the toolbar.",
+  "Category": "Editor",
+  "CanContainContent": false,
+  "Modules": [ { "Name": "WorkHourTracker", "Type": "Editor", "LoadingPhase": "Default" } ]
+}
